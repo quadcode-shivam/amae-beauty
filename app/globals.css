@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #fff8f3;
+  --color-linen: #fcf3eb;
+  --color-blush: #f7dce0;
+  --color-blush-deep: #eeb9c0;
+  --color-crimson: #9b111e;
+  --color-ink: #111111;
+  --color-muted: #6b625f;
+  --color-line: #eadfd8;
+  --font-hand: var(--font-gochi), cursive;
+  --font-sign: var(--font-delafield), cursive;
+  --font-serif: var(--font-caslon), "Libre Caslon Text", Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-bodoni), "Bodoni Moda", Georgia, serif;
+}
+
+body {
+  background: #fff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3 { font-family: var(--font-serif); }
+h1 em, h2 em, h3 em { color: var(--color-crimson); font-style: italic; }
+
+:focus-visible { outline: 2px solid var(--color-crimson); outline-offset: 2px; }
+
+@keyframes marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee { animation: none !important; } }
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .btn { @apply inline-flex min-h-11 items-center justify-center gap-2 bg-ink px-6 text-sm tracking-wide text-white transition hover:bg-crimson disabled:cursor-not-allowed disabled:bg-neutral-300 disabled:text-neutral-600; }
+  .btn-light { @apply inline-flex min-h-11 items-center justify-center gap-2 border border-line bg-white px-6 text-sm text-ink transition hover:border-ink disabled:opacity-50; }
+  .field { @apply min-h-11 w-full border border-line bg-white px-3 py-2 text-sm outline-none focus:border-ink; }
+  .label { @apply mb-1 block text-xs text-muted; }
+  .skeleton { @apply animate-pulse bg-cream; }
+  .marquee { animation: marquee 40s linear infinite; }
+  .satin {
+    background: linear-gradient(100deg, #f3c3c9, #fbe3e5 22%, #eeb4bd 45%, #fbe0e3 68%, #efbcc3);
+    box-shadow: 0 3px 8px rgb(120 40 50 / 0.18);
+  }
+}

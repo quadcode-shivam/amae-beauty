@@ -1,0 +1,10 @@
+const base = { width: 20, height: 20, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 1.6, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
+export const SearchIcon = () => <svg {...base}><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4 4" /></svg>;
+export const HeartIcon = ({ filled = false }) => <svg {...base} fill={filled ? "currentColor" : "none"}><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.2 4.3 4.3 0 0 1 19.500 10c0 5.4-7.500 10-7.500 10Z" /></svg>;
+export const BagIcon = () => <svg {...base}><path d="M5.500 8h13l-1 12h-11L5.500 8Z" /><path d="M9 10V7a3 3 0 0 1 6 0v3" /></svg>;
+export const MenuIcon = () => <svg {...base}><path d="M4 7h16M4 12h16M4 17h16" /></svg>;
+export const CloseIcon = () => <svg {...base}><path d="m6 6 12 12M18 6 6 18" /></svg>;
+export const TruckIcon = () => <svg {...base}><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7" /><circle cx="7" cy="17.500" r="1.500" /><circle cx="17" cy="17.500" r="1.500" /></svg>;
+export const ReturnIcon = () => <svg {...base}><path d="M4 12a8 8 0 1 0 2.500-5.800L4 8.500" /><path d="M4 4v4.500h4.500" /></svg>;
+export const ClockIcon = () => <svg {...base}><circle cx="12" cy="12" r="8" /><path d="M12 8v4l3 2" /></svg>;
+export const BoxIcon = () => <svg {...base}><path d="m4 8 8-4 8 4v8l-8 4-8-4V8ZM4 8l8 4 8-4M12 12v8" /></svg>;
